@@ -1,0 +1,50 @@
+{
+  "expo": {
+    "name": "XRay Vision",
+    "slug": "xray-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#05080f",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Erlaube $(PRODUCT_NAME) Zugriff auf die Kamera, um Körperregionen im Video zu erkennen und anatomische Overlays einzublenden."
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Erlaube $(PRODUCT_NAME) Zugriff auf deine Fotos.",
+          "savePhotosPermission": "Erlaube $(PRODUCT_NAME), Snapshots in deiner Foto-Mediathek zu speichern."
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#05080f",
+          "image": "./assets/android-icon-foreground.png",
+          "imageWidth": 220,
+          "resizeMode": "contain"
+        }
+      ]
+    ]
+  }
+}
